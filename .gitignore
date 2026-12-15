@@ -1,0 +1,25 @@
+
+# Credenciales y variables privadas
+.env
+.env.*
+!.env.example
+secrets/
+credentials.json
+token.json
+
+# Configuración privada de Google Apps Script
+.clasp.json
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales y registros
+*.log
+*.tmp
+*.bak
+
+# Documentación institucional privada
+documentos-internos/
+datos-colaboradores/
